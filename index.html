@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Folios packages</title>
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; max-width: 44rem; margin: 3rem auto; padding: 0 1.25rem; color: #2c001e; }
+  h1 { color: #e95420; }
+  pre { background: #f6f2f4; padding: 1rem; border-radius: .5rem; overflow-x: auto; font-size: 14px; }
+  code { font-size: 14px; }
+</style>
+</head>
+<body>
+<h1>Folios packages</h1>
+<p>Signed Debian 13 packages for Folios, built automatically from the project after its checks pass.
+<code>stable</code> follows <code>main</code>; <code>developer</code> follows <code>integration</code>.</p>
+<h2>Connect an existing Folios guest</h2>
+<p>In the guest's terminal (Folios disks from this point on are already connected):</p>
+<pre>python3 -c "import urllib.request,sys; sys.stdout.buffer.write(urllib.request.urlopen('https://lightmaterialworks.github.io/folios-apt/install.sh').read())" &gt; /tmp/folios-repo.sh
+sudo sh /tmp/folios-repo.sh stable</pre>
+<p>Then reboot. Later updates come from <b>Software Updates</b> in the System Folio, or <code>sudo folios-update --install</code>.</p>
+<h2>Manual setup</h2>
+<pre>deb [signed-by=/usr/share/keyrings/folios-archive-keyring.gpg] https://lightmaterialworks.github.io/folios-apt stable main</pre>
+<p>Signing key: <a href="folios-archive-keyring.gpg">folios-archive-keyring.gpg</a></p>
+</body>
+</html>

@@ -1,0 +1,33 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Folios
+Label: Folios
+Suite: developer
+Codename: developer
+Date: Fri, 25 Dec 2026 07:29:14 GMT
+Architectures: arm64 amd64
+Components: main
+Description: Folios developer packages
+MD5Sum:
+ 3aef57d4d55e97bc6a71169f4a50476b    48569 main/binary-arm64/Packages
+ 0d05f250da59af9b6d857cfc5ebb12fd     6955 main/binary-arm64/Packages.gz
+ 2099ad514b9fd35928bdeba38efd67b6    48569 main/binary-amd64/Packages
+ a34cd9b15414a6cf0b59ffa002f014f2     6951 main/binary-amd64/Packages.gz
+SHA1:
+ 9832357a240fb4f42b935b50611af969f7b8dce3    48569 main/binary-arm64/Packages
+ e56afbf6a059d85fd7e8f7df4c09f5635b61d08b     6955 main/binary-arm64/Packages.gz
+ 3f75cd624657ec75681ba2200b5de4f07822f0dc    48569 main/binary-amd64/Packages
+ ced3431ed07d2f2846d079a1eb8c111a9ef87cfb     6951 main/binary-amd64/Packages.gz
+SHA256:
+ f6e9c69b3820af4a2cab7cf33261443d5ddb27ff21b81a5e03a685cc3938a8c4    48569 main/binary-arm64/Packages
+ 6b5d4b1fa56355f0ddb7cbcd0533c1e13383f2672199d3554b2fd9090a571fe1     6955 main/binary-arm64/Packages.gz
+ 6c541686f27be90a078d50957bd88a85906e30ed783400df8c41cc7423f2b484    48569 main/binary-amd64/Packages
+ f36b9d1afb7afd8717d4349163014df63182913388487c4eb4f9075bac9f7a57     6951 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQTs0vdcQpPo3//JYx/cjCKENE8yowUCay4bSgAKCRDcjCKENE8y
+o42cAQDIY0TXXFg4mCrVxS81xqwBa6b53/9iPkpSGdHpsiN5GAEAu52qkrTK5HU9
+Bh2FuJYUOu0hyLEBSE5wlUogBNakIAs=
+=6p5n
+-----END PGP SIGNATURE-----

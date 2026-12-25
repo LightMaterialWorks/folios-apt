@@ -1,0 +1,11 @@
+Package: folios-preview
+Version: 1.141+g30e753f321
+Architecture: amd64
+Maintainer: Folios <folios@localhost>
+Depends: python3, python3-gi, gir1.2-glib-2.0, qmlscene, qtwayland5, qml-module-qtwayland-compositor, qml-module-qtquick2, qml-module-qtquick-window2, qml-module-qtquick-controls2, qml-module-qtquick-layouts, qml-module-qtgraphicaleffects, qml-module-qt-labs-settings, qml-module-qtquick-templates2, qml-module-gsettings1.0, dconf-gsettings-backend, fonts-material-design-icons-iconfont, cage | sway, policykit-1 | polkitd, libpam-modules
+Description: Folios compositor, Marginalia and Ask Unity router
+Filename: pool/stable/folios-preview_1.141+g30e753f321_amd64.deb
+Size: 201392
+MD5sum: 3494d4b2f0cbfeed1a806dfe2fa6c85f
+SHA1: a24e117fbf2c34a2faf9a154123d286b078702fe
+SHA256: 6dff7890fced29df87cb0713bdafd01a000f0a7946c816079d7ca703fbb6b3f8
