@@ -1,0 +1,805 @@
+Package: folios-preview
+Version: 1.225.97+g9448a891b9
+Architecture: arm64
+Maintainer: Folios <folios@localhost>
+Depends: python3, python3-gi, gir1.2-glib-2.0, qmlscene, libqt5svg5, qtwayland5, qml-module-qtwayland-compositor, qml-module-qtquick2, qml-module-qtquick-window2, qml-module-qtquick-controls2, qml-module-qtquick-layouts, qml-module-qtgraphicaleffects, qml-module-qt-labs-settings, qml-module-qtquick-templates2, qml-module-gsettings1.0, dconf-gsettings-backend, fonts-material-design-icons-iconfont, cage | sway, policykit-1 | polkitd, libpam-modules, pipewire-audio
+Recommends: libpam-u2f, pamu2fcfg, pulseaudio-utils, pipewire-bin, lomiri-sounds, gammastep, swayidle, power-profiles-daemon, upower, folios-phone, folios-calculator, folios-music, folios-photos, folios-messages, folios-files, folios-browser, chromium
+Provides: folios-suru-kit (= 3)
+Description: Folios compositor, Marginalia and Ask Unity router
+Filename: pool/developer/folios-preview_1.225.97+g9448a891b9_arm64.deb
+Size: 1234672
+MD5sum: 6f2b6c7790f3906cb0b2e377b0448acd
+SHA1: 86850a34fef5fa8279aec53f9fb10c77ebaeed69
+SHA256: ae87d0684f9d80d21219385253e6768094455e29270232e0769c26798c564904
+
+Package: folios-preview
+Version: 1.225.93+ge8ff5a9ed1
+Architecture: arm64
+Maintainer: Folios <folios@localhost>
+Depends: python3, python3-gi, gir1.2-glib-2.0, qmlscene, libqt5svg5, qtwayland5, qml-module-qtwayland-compositor, qml-module-qtquick2, qml-module-qtquick-window2, qml-module-qtquick-controls2, qml-module-qtquick-layouts, qml-module-qtgraphicaleffects, qml-module-qt-labs-settings, qml-module-qtquick-templates2, qml-module-gsettings1.0, dconf-gsettings-backend, fonts-material-design-icons-iconfont, cage | sway, policykit-1 | polkitd, libpam-modules
+Recommends: libpam-u2f, pamu2fcfg, pulseaudio-utils, pipewire-bin, lomiri-sounds, gammastep, swayidle, power-profiles-daemon, upower, folios-phone, folios-calculator, folios-music, folios-photos, folios-messages, folios-files, folios-browser, chromium
+Provides: folios-suru-kit (= 3)
+Description: Folios compositor, Marginalia and Ask Unity router
+Filename: pool/developer/folios-preview_1.225.93+ge8ff5a9ed1_arm64.deb
+Size: 1234676
+MD5sum: 20dcfddf99827dabdde4e1cc41ee1425
+SHA1: add100b39616ef83ff022fe414efb3dff79702d8
+SHA256: 1422c647f45cf143d4d14049eb19c402a2295b2d7ab5f875ba6b850025b9ba28
+
+Package: folios-preview
+Version: 1.225.90+gdc4b3cebf6
+Architecture: arm64
+Maintainer: Folios <folios@localhost>
+Depends: python3, python3-gi, gir1.2-glib-2.0, qmlscene, libqt5svg5, qtwayland5, qml-module-qtwayland-compositor, qml-module-qtquick2, qml-module-qtquick-window2, qml-module-qtquick-controls2, qml-module-qtquick-layouts, qml-module-qtgraphicaleffects, qml-module-qt-labs-settings, qml-module-qtquick-templates2, qml-module-gsettings1.0, dconf-gsettings-backend, fonts-material-design-icons-iconfont, cage | sway, policykit-1 | polkitd, libpam-modules
+Recommends: libpam-u2f, pamu2fcfg, pulseaudio-utils, pipewire-bin, lomiri-sounds, gammastep, swayidle, power-profiles-daemon, upower, folios-phone, folios-calculator, folios-music, folios-messages, folios-files, folios-browser, chromium
+Provides: folios-suru-kit (= 3)
+Description: Folios compositor, Marginalia and Ask Unity router
+Filename: pool/developer/folios-preview_1.225.90+gdc4b3cebf6_arm64.deb
+Size: 1234672
+MD5sum: 9e6239265d6eba5c032d9b4beea60100
+SHA1: 896e396038f78a1198fcb48adec3d572ef22e989
+SHA256: 0b7dc3f24132d62f0cabfac205bcc4f4bb7e1eab19c11ae02ff7122c1a836db0
+
+Package: folios-preview
+Version: 1.225.83+g3710454b09
+Architecture: arm64
+Maintainer: Folios <folios@localhost>
+Depends: python3, python3-gi, gir1.2-glib-2.0, qmlscene, libqt5svg5, qtwayland5, qml-module-qtwayland-compositor, qml-module-qtquick2, qml-module-qtquick-window2, qml-module-qtquick-controls2, qml-module-qtquick-layouts, qml-module-qtgraphicaleffects, qml-module-qt-labs-settings, qml-module-qtquick-templates2, qml-module-gsettings1.0, dconf-gsettings-backend, fonts-material-design-icons-iconfont, cage | sway, policykit-1 | polkitd, libpam-modules
+Recommends: libpam-u2f, pamu2fcfg, pulseaudio-utils, pipewire-bin, lomiri-sounds, gammastep, swayidle, power-profiles-daemon, upower, folios-phone, folios-calculator, folios-music, folios-messages, folios-files, folios-browser, chromium
+Provides: folios-suru-kit (= 3)
+Description: Folios compositor, Marginalia and Ask Unity router
+Filename: pool/developer/folios-preview_1.225.83+g3710454b09_arm64.deb
+Size: 1230092
+MD5sum: 9b439a860caa7697d7a73193837f5b48
+SHA1: 2c6bc464569a47d35c2a697676744fb71c13e335
+SHA256: 664ef2f76fe08492d2073edfe5506cd124ddf205c1eb519f8a0e081d226f124f
+
+Package: folios-preview
+Version: 1.225.80+g8c19cadac2
+Architecture: arm64
+Maintainer: Folios <folios@localhost>
+Depends: python3, python3-gi, gir1.2-glib-2.0, qmlscene, libqt5svg5, qtwayland5, qml-module-qtwayland-compositor, qml-module-qtquick2, qml-module-qtquick-window2, qml-module-qtquick-controls2, qml-module-qtquick-layouts, qml-module-qtgraphicaleffects, qml-module-qt-labs-settings, qml-module-qtquick-templates2, qml-module-gsettings1.0, dconf-gsettings-backend, fonts-material-design-icons-iconfont, cage | sway, policykit-1 | polkitd, libpam-modules
+Recommends: libpam-u2f, pamu2fcfg, pulseaudio-utils, pipewire-bin, lomiri-sounds, gammastep, swayidle, power-profiles-daemon, upower, folios-phone, folios-calculator, folios-music, folios-messages, folios-browser, chromium
+Provides: folios-suru-kit (= 3)
+Description: Folios compositor, Marginalia and Ask Unity router
+Filename: pool/developer/folios-preview_1.225.80+g8c19cadac2_arm64.deb
+Size: 1230012
+MD5sum: e718f04a2d9dd3f0856ee1c5ff814efa
+SHA1: b8b0ce98ee2da4ba7762c34fff9312bb6b756ddf
+SHA256: ab9096b337288e4c23c55eb4c1be98056b85aa5940f2044651150bfe7856a269
+
+Package: folios-preview
+Version: 1.82+gdba184bc0c
+Architecture: all
+Maintainer: Folios <folios@localhost>
+Depends: python3, python3-gi, gir1.2-glib-2.0, qmlscene, qtwayland5, qml-module-qtwayland-compositor, qml-module-qtquick2, qml-module-qtquick-window2, qml-module-qtquick-controls2, qml-module-qtquick-layouts, qml-module-qtgraphicaleffects, qml-module-qt-labs-settings, qml-module-qtquick-templates2, qml-module-gsettings1.0, dconf-gsettings-backend, fonts-material-design-icons-iconfont, cage | sway, policykit-1 | polkitd
+Description: Folios compositor, Marginalia and Ask Unity router
+Filename: pool/developer/folios-preview_1.82+gdba184bc0c_all.deb
+Size: 106258
+MD5sum: 0028daac552cb75350346a11fc71cdf9
+SHA1: 449909f8fa8fcb14c6c3b83a891fecaa47fd2e71
+SHA256: dcc59e2442d5336818cf5c0f85a5926fddf42d8fe28b910b0afd42abaaa9c3a5
+
+Package: folios-preview
+Version: 1.79+g9e50b43b97
+Architecture: all
+Maintainer: Folios <folios@localhost>
+Depends: python3, python3-gi, gir1.2-glib-2.0, qmlscene, qtwayland5, qml-module-qtwayland-compositor, qml-module-qtquick2, qml-module-qtquick-window2, qml-module-qtquick-controls2, qml-module-qtquick-layouts, qml-module-qtgraphicaleffects, qml-module-qt-labs-settings, qml-module-qtquick-templates2, qml-module-gsettings1.0, dconf-gsettings-backend, fonts-material-design-icons-iconfont, cage | sway, policykit-1 | polkitd
+Description: Folios compositor, Marginalia and Ask Unity router
+Filename: pool/developer/folios-preview_1.79+g9e50b43b97_all.deb
+Size: 106058
+MD5sum: 46bf6066ba5ef340eebb8df22c479834
+SHA1: 63a9f3382ffe0212838c120646eb787af2813ad4
+SHA256: 7f06f066a9775e4af9e586e966a88c75973682a40f15c8a7be22166593c86fa6
+
+Package: folios-preview
+Version: 1.76+gcf868eca37
+Architecture: all
+Maintainer: Folios <folios@localhost>
+Depends: python3, python3-gi, gir1.2-glib-2.0, qmlscene, qtwayland5, qml-module-qtwayland-compositor, qml-module-qtquick2, qml-module-qtquick-window2, qml-module-qtquick-controls2, qml-module-qtquick-layouts, qml-module-qtgraphicaleffects, qml-module-qt-labs-settings, qml-module-qtquick-templates2, qml-module-gsettings1.0, dconf-gsettings-backend, fonts-material-design-icons-iconfont, cage | sway, policykit-1 | polkitd
+Description: Folios compositor, Marginalia and Ask Unity router
+Filename: pool/developer/folios-preview_1.76+gcf868eca37_all.deb
+Size: 105886
+MD5sum: 3c6836eabb15975b1ba488cf625ad3d1
+SHA1: 930e00374c47b6fbea88de8acb975b56d40a0fd3
+SHA256: c0806ef3659ac4bd02bb550f969dff10f559d791b9eef12ffda5746056d702b8
+
+Package: folios-preview
+Version: 1.73+g0ea32d123b
+Architecture: all
+Maintainer: Folios <folios@localhost>
+Depends: python3, python3-gi, gir1.2-glib-2.0, qmlscene, qtwayland5, qml-module-qtwayland-compositor, qml-module-qtquick2, qml-module-qtquick-window2, qml-module-qtquick-controls2, qml-module-qtquick-layouts, qml-module-qtgraphicaleffects, qml-module-qt-labs-settings, qml-module-qtquick-templates2, qml-module-gsettings1.0, dconf-gsettings-backend, fonts-material-design-icons-iconfont, cage | sway, policykit-1 | polkitd
+Description: Folios compositor, Marginalia and Ask Unity router
+Filename: pool/developer/folios-preview_1.73+g0ea32d123b_all.deb
+Size: 105808
+MD5sum: b8596abd40b45d79da9c0916d26338f1
+SHA1: 62212993fcc0bccec73bebdf3a4066caea7a2ddd
+SHA256: f5b661df6f013f9a4646536bb0d5a2796b8fb259427f731772055ae52d0e4dac
+
+Package: folios-preview
+Version: 1.62+ga683ac175c
+Architecture: all
+Maintainer: Folios <folios@localhost>
+Depends: python3, python3-gi, gir1.2-glib-2.0, qmlscene, qtwayland5, qml-module-qtwayland-compositor, qml-module-qtquick2, qml-module-qtquick-window2, qml-module-qtquick-controls2, qml-module-qtquick-layouts, qml-module-qtgraphicaleffects, qml-module-qt-labs-settings, fonts-material-design-icons-iconfont, cage | sway, policykit-1 | polkitd
+Description: Folios compositor, Marginalia and Ask Unity router
+Filename: pool/developer/folios-preview_1.62+ga683ac175c_all.deb
+Size: 103464
+MD5sum: 70b8cc403b9768bbca1b45da792ba152
+SHA1: dff5427fda9954f7dc844a765a8f709bb6acc334
+SHA256: 3e9ecc839ed81122d9e5b49176d3e4d7ef78b7e636f8bfd9423f13160f85f510
+
+Package: folios-calculator
+Version: 0.2.1+225.97
+Architecture: all
+Maintainer: Light Material Works <folios-ci@users.noreply.github.com>
+Installed-Size: 628
+Depends: folios-preview, folios-suru-kit (>= 3), qmlscene, qml-module-qtquick2, qml-module-qtquick-window2, qml-module-qtquick-localstorage, qml-module-qtgraphicaleffects, qml-module-gsettings1.0, fonts-material-design-icons-iconfont
+Recommends: fonts-ubuntu
+Conflicts: lomiri-calculator-app
+Replaces: lomiri-calculator-app
+Provides: lomiri-calculator-app
+Section: math
+Priority: optional
+Homepage: https://github.com/ubports/calculator-app
+Description: Calculator app for Folios
+ Everyday and scientific calculations in the Suru design, with searchable
+ history and favorites, forked from the UBports calculator-app, which it
+ replaces. Adapts to
+ phones, tablets and desktop windows, and leaves every edge swipe to Folios.
+Filename: pool/developer/folios-calculator_0.2.1+225.97_all.deb
+Size: 126856
+MD5sum: 9dbaaff1bd21321e34048cb05c000fe7
+SHA1: a9c696031e15ee8ed1ef04f7f4a347763daf3695
+SHA256: 0900abf35b9e33cf600312bee2180dbeb503df044b5134ea0b6fb3144956d88e
+
+Package: folios-calculator
+Version: 0.2.1+225.93
+Architecture: all
+Maintainer: Light Material Works <folios-ci@users.noreply.github.com>
+Installed-Size: 628
+Depends: folios-preview, folios-suru-kit (>= 3), qmlscene, qml-module-qtquick2, qml-module-qtquick-window2, qml-module-qtquick-localstorage, qml-module-qtgraphicaleffects, qml-module-gsettings1.0, fonts-material-design-icons-iconfont
+Recommends: fonts-ubuntu
+Conflicts: lomiri-calculator-app
+Replaces: lomiri-calculator-app
+Provides: lomiri-calculator-app
+Section: math
+Priority: optional
+Homepage: https://github.com/ubports/calculator-app
+Description: Calculator app for Folios
+ Everyday and scientific calculations in the Suru design, with searchable
+ history and favorites, forked from the UBports calculator-app, which it
+ replaces. Adapts to
+ phones, tablets and desktop windows, and leaves every edge swipe to Folios.
+Filename: pool/developer/folios-calculator_0.2.1+225.93_all.deb
+Size: 126884
+MD5sum: 36c19413a68c504ae4269b2244f4334f
+SHA1: 61655e725e0f2190d7b868e662280692e6f62710
+SHA256: ae3fe5da4f0701df2c611aa2e46328a8f1c880d56e8421b1e30a5ad7627082cd
+
+Package: folios-calculator
+Version: 0.2.1+225.90
+Architecture: all
+Maintainer: Light Material Works <folios-ci@users.noreply.github.com>
+Installed-Size: 628
+Depends: folios-preview, folios-suru-kit (>= 3), qmlscene, qml-module-qtquick2, qml-module-qtquick-window2, qml-module-qtquick-localstorage, qml-module-qtgraphicaleffects, qml-module-gsettings1.0, fonts-material-design-icons-iconfont
+Recommends: fonts-ubuntu
+Conflicts: lomiri-calculator-app
+Replaces: lomiri-calculator-app
+Provides: lomiri-calculator-app
+Section: math
+Priority: optional
+Homepage: https://github.com/ubports/calculator-app
+Description: Calculator app for Folios
+ Everyday and scientific calculations in the Suru design, with searchable
+ history and favorites, forked from the UBports calculator-app, which it
+ replaces. Adapts to
+ phones, tablets and desktop windows, and leaves every edge swipe to Folios.
+Filename: pool/developer/folios-calculator_0.2.1+225.90_all.deb
+Size: 126844
+MD5sum: 64d224fe108533a7fc8393de8e28ced3
+SHA1: 0920121007295ea8e2f52624e11260a05c3fe5eb
+SHA256: d70abb627ae0fa7858e71e320d68ff0f44d6b00a1e3f7f594ec8da952f6cf269
+
+Package: folios-calculator
+Version: 0.2.1+225.83
+Architecture: all
+Maintainer: Light Material Works <folios-ci@users.noreply.github.com>
+Installed-Size: 628
+Depends: folios-preview, folios-suru-kit (>= 3), qmlscene, qml-module-qtquick2, qml-module-qtquick-window2, qml-module-qtquick-localstorage, qml-module-qtgraphicaleffects, qml-module-gsettings1.0, fonts-material-design-icons-iconfont
+Recommends: fonts-ubuntu
+Conflicts: lomiri-calculator-app
+Replaces: lomiri-calculator-app
+Provides: lomiri-calculator-app
+Section: math
+Priority: optional
+Homepage: https://github.com/ubports/calculator-app
+Description: Calculator app for Folios
+ Everyday and scientific calculations in the Suru design, with searchable
+ history and favorites, forked from the UBports calculator-app, which it
+ replaces. Adapts to
+ phones, tablets and desktop windows, and leaves every edge swipe to Folios.
+Filename: pool/developer/folios-calculator_0.2.1+225.83_all.deb
+Size: 126864
+MD5sum: c19c30303d2ae8ec0a42bab331335ff0
+SHA1: 792edfd40d467e2431e6ac19746dc0ca3586ea40
+SHA256: e0535f90c7005575de25766ae2f5f98a15370d82466b18fe0688ceba45154aff
+
+Package: folios-calculator
+Version: 0.2.1+225.80
+Architecture: all
+Maintainer: Light Material Works <folios-ci@users.noreply.github.com>
+Installed-Size: 628
+Depends: folios-preview, folios-suru-kit (>= 3), qmlscene, qml-module-qtquick2, qml-module-qtquick-window2, qml-module-qtquick-localstorage, qml-module-qtgraphicaleffects, qml-module-gsettings1.0, fonts-material-design-icons-iconfont
+Recommends: fonts-ubuntu
+Conflicts: lomiri-calculator-app
+Replaces: lomiri-calculator-app
+Provides: lomiri-calculator-app
+Section: math
+Priority: optional
+Homepage: https://github.com/ubports/calculator-app
+Description: Calculator app for Folios
+ Everyday and scientific calculations in the Suru design, with searchable
+ history and favorites, forked from the UBports calculator-app, which it
+ replaces. Adapts to
+ phones, tablets and desktop windows, and leaves every edge swipe to Folios.
+Filename: pool/developer/folios-calculator_0.2.1+225.80_all.deb
+Size: 126888
+MD5sum: 62f68d40707b2b5b2be5514d1fe78996
+SHA1: 5cf221c97c2a866ae865317886c2eb2f720da891
+SHA256: a83610f4d168f58fc148dbe44ac16e3126c026ace2df193c468ae27cb664c3c4
+
+Package: folios-browser
+Version: 0.2.0+225.97
+Architecture: arm64
+Maintainer: Light Material Works <folios-ci@users.noreply.github.com>
+Installed-Size: 716
+Depends: folios-preview, folios-suru-kit (>= 2), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.46.0), libpsl5t64 (>= 0.13.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6sql6 (>= 6.8.2), libqt6webenginecore6 (>= 6.6.0), libqt6webenginecore6-bin (>= 6.6.0), libqt6webenginequick6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 5), libqt6sql6-sqlite, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-dialogs, qml6-module-qtqml, qml6-module-qtqml-models, qml6-module-qtqml-workerscript, qml6-module-qtwebengine, qml6-module-qtwebengine-controlsdelegates, qml6-module-qt5compat-graphicaleffects, fonts-material-design-icons-iconfont, xdg-utils
+Recommends: fonts-ubuntu, qt6-wayland
+Conflicts: morph-browser
+Replaces: morph-browser
+Provides: morph-browser, www-browser, x-www-browser
+Section: web
+Priority: optional
+Homepage: https://gitlab.com/ubports/development/core/morph-browser
+Description: Web browser for Folios
+ Tabs, history, bookmarks and downloads in the Suru design, forked from
+ UBports' Morph Browser, which it replaces, and running on Qt 6 WebEngine. Its buttons are in a
+ bar at the bottom, so every edge swipe stays with Folios.
+Filename: pool/developer/folios-browser_0.2.0+225.97_arm64.deb
+Size: 144680
+MD5sum: d721792ee98cfa8fbb110d8494bf0baf
+SHA1: 04994a7246f0e2ce8fe34e12788a28884b9a9cf4
+SHA256: 870bbc689e8a68c23c60ce8b768c8b2833112ba46074c7048b2128278627d975
+
+Package: folios-browser
+Version: 0.2.0+225.93
+Architecture: arm64
+Maintainer: Light Material Works <folios-ci@users.noreply.github.com>
+Installed-Size: 716
+Depends: folios-preview, folios-suru-kit (>= 2), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.46.0), libpsl5t64 (>= 0.13.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6sql6 (>= 6.8.2), libqt6webenginecore6 (>= 6.6.0), libqt6webenginecore6-bin (>= 6.6.0), libqt6webenginequick6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 5), libqt6sql6-sqlite, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-dialogs, qml6-module-qtqml, qml6-module-qtqml-models, qml6-module-qtqml-workerscript, qml6-module-qtwebengine, qml6-module-qtwebengine-controlsdelegates, qml6-module-qt5compat-graphicaleffects, fonts-material-design-icons-iconfont, xdg-utils
+Recommends: fonts-ubuntu, qt6-wayland
+Conflicts: morph-browser
+Replaces: morph-browser
+Provides: morph-browser, www-browser, x-www-browser
+Section: web
+Priority: optional
+Homepage: https://gitlab.com/ubports/development/core/morph-browser
+Description: Web browser for Folios
+ Tabs, history, bookmarks and downloads in the Suru design, forked from
+ UBports' Morph Browser, which it replaces, and running on Qt 6 WebEngine. Its buttons are in a
+ bar at the bottom, so every edge swipe stays with Folios.
+Filename: pool/developer/folios-browser_0.2.0+225.93_arm64.deb
+Size: 144636
+MD5sum: 6e215b88858cd29964ce53231e2b5967
+SHA1: e3c7e519acb39b2f38a8979be5137a5ea821872e
+SHA256: 3c010a75f9bce28d5931b7d765575ad89a21f45fc51c31f186e7fdd4f3008ba2
+
+Package: folios-browser
+Version: 0.2.0+225.90
+Architecture: arm64
+Maintainer: Light Material Works <folios-ci@users.noreply.github.com>
+Installed-Size: 716
+Depends: folios-preview, folios-suru-kit (>= 2), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.46.0), libpsl5t64 (>= 0.13.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6sql6 (>= 6.8.2), libqt6webenginecore6 (>= 6.6.0), libqt6webenginecore6-bin (>= 6.6.0), libqt6webenginequick6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 5), libqt6sql6-sqlite, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-dialogs, qml6-module-qtqml, qml6-module-qtqml-models, qml6-module-qtqml-workerscript, qml6-module-qtwebengine, qml6-module-qtwebengine-controlsdelegates, qml6-module-qt5compat-graphicaleffects, fonts-material-design-icons-iconfont, xdg-utils
+Recommends: fonts-ubuntu, qt6-wayland
+Conflicts: morph-browser
+Replaces: morph-browser
+Provides: morph-browser, www-browser, x-www-browser
+Section: web
+Priority: optional
+Homepage: https://gitlab.com/ubports/development/core/morph-browser
+Description: Web browser for Folios
+ Tabs, history, bookmarks and downloads in the Suru design, forked from
+ UBports' Morph Browser, which it replaces, and running on Qt 6 WebEngine. Its buttons are in a
+ bar at the bottom, so every edge swipe stays with Folios.
+Filename: pool/developer/folios-browser_0.2.0+225.90_arm64.deb
+Size: 144200
+MD5sum: 138db42edf14cf619c1137770e752ae6
+SHA1: 7caa086b47ac7e7c46b26593b68ccce9d268d527
+SHA256: 80a72d4788f6078c844761fc85a5fe6ade47c9166d984038eeacb95b39be4af8
+
+Package: folios-browser
+Version: 0.2.0+225.83
+Architecture: arm64
+Maintainer: Light Material Works <folios-ci@users.noreply.github.com>
+Installed-Size: 716
+Depends: folios-preview, folios-suru-kit (>= 2), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.46.0), libpsl5t64 (>= 0.13.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6sql6 (>= 6.8.2), libqt6webenginecore6 (>= 6.6.0), libqt6webenginecore6-bin (>= 6.6.0), libqt6webenginequick6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 5), libqt6sql6-sqlite, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-dialogs, qml6-module-qtqml, qml6-module-qtqml-models, qml6-module-qtqml-workerscript, qml6-module-qtwebengine, qml6-module-qtwebengine-controlsdelegates, qml6-module-qt5compat-graphicaleffects, fonts-material-design-icons-iconfont, xdg-utils
+Recommends: fonts-ubuntu, qt6-wayland
+Conflicts: morph-browser
+Replaces: morph-browser
+Provides: morph-browser, www-browser, x-www-browser
+Section: web
+Priority: optional
+Homepage: https://gitlab.com/ubports/development/core/morph-browser
+Description: Web browser for Folios
+ Tabs, history, bookmarks and downloads in the Suru design, forked from
+ UBports' Morph Browser, which it replaces, and running on Qt 6 WebEngine. Its buttons are in a
+ bar at the bottom, so every edge swipe stays with Folios.
+Filename: pool/developer/folios-browser_0.2.0+225.83_arm64.deb
+Size: 144792
+MD5sum: d2106d9164ae130916ed8bfda0c2ad56
+SHA1: 38b22ad2a92a8d3858bda1092dcf669b26d29406
+SHA256: b34ffea943cfe8906f0cc40a32060d47f6387b4d463cc51f8e5be42884eb6957
+
+Package: folios-browser
+Version: 0.2.0+225.80
+Architecture: arm64
+Maintainer: Light Material Works <folios-ci@users.noreply.github.com>
+Installed-Size: 716
+Depends: folios-preview, folios-suru-kit (>= 2), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.46.0), libpsl5t64 (>= 0.13.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6sql6 (>= 6.8.2), libqt6webenginecore6 (>= 6.6.0), libqt6webenginecore6-bin (>= 6.6.0), libqt6webenginequick6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 5), libqt6sql6-sqlite, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtquick-dialogs, qml6-module-qtqml, qml6-module-qtqml-models, qml6-module-qtqml-workerscript, qml6-module-qtwebengine, qml6-module-qtwebengine-controlsdelegates, qml6-module-qt5compat-graphicaleffects, fonts-material-design-icons-iconfont, xdg-utils
+Recommends: fonts-ubuntu, qt6-wayland
+Conflicts: morph-browser
+Replaces: morph-browser
+Provides: morph-browser, www-browser, x-www-browser
+Section: web
+Priority: optional
+Homepage: https://gitlab.com/ubports/development/core/morph-browser
+Description: Web browser for Folios
+ Tabs, history, bookmarks and downloads in the Suru design, forked from
+ UBports' Morph Browser, which it replaces, and running on Qt 6 WebEngine. Its buttons are in a
+ bar at the bottom, so every edge swipe stays with Folios.
+Filename: pool/developer/folios-browser_0.2.0+225.80_arm64.deb
+Size: 144164
+MD5sum: 7179716a7f1f84f388fac82df47c6464
+SHA1: 514899111c71eaa3d6bee43cbba3c63d44284a9b
+SHA256: bc2860f0104140f6cc2043b88ca23103cd794ddc564f3b4c139433c241458141
+
+Package: folios-phone
+Version: 0.1.5+225.97
+Architecture: all
+Maintainer: Light Material Works <folios-ci@users.noreply.github.com>
+Installed-Size: 208
+Depends: folios-preview, folios-suru-kit (>= 3), qmlscene, qml-module-qtquick2, qml-module-qtquick-window2, qml-module-qtquick-controls2, qml-module-qtgraphicaleffects, qml-module-qt-labs-settings, qml-module-gsettings1.0, fonts-material-design-icons-iconfont
+Recommends: qml-module-lomiri-telephony, qml-module-lomiri-telephony-phonenumber, qml-module-lomiri-history, lomiri-telephony-service, lomiri-history-service, qml-module-qtcontacts, fonts-ubuntu
+Section: comm
+Priority: optional
+Homepage: https://github.com/ubports/dialer-app
+Description: Phone app for Folios
+ Keypad, favorites, recents, contacts, voicemail and calls in the Suru
+ design, forked from the UBports dialer-app. Calls go through the Lomiri
+ telephony service (Recommends). "Phone (Demo)" shows the screens with
+ sample people on machines without a modem.
+Filename: pool/developer/folios-phone_0.1.5+225.97_all.deb
+Size: 25052
+MD5sum: 7825989d96e39b0f53be7b486e98d189
+SHA1: e28214179b5f55c51f64b0a7ed93d6944e2a379e
+SHA256: 51f9046ae8a083adcecf6e961714b36241ccf63d894ce791d815da08d2a7f09f
+
+Package: folios-phone
+Version: 0.1.5+225.93
+Architecture: all
+Maintainer: Light Material Works <folios-ci@users.noreply.github.com>
+Installed-Size: 208
+Depends: folios-preview, folios-suru-kit (>= 3), qmlscene, qml-module-qtquick2, qml-module-qtquick-window2, qml-module-qtquick-controls2, qml-module-qtgraphicaleffects, qml-module-qt-labs-settings, qml-module-gsettings1.0, fonts-material-design-icons-iconfont
+Recommends: qml-module-lomiri-telephony, qml-module-lomiri-telephony-phonenumber, qml-module-lomiri-history, lomiri-telephony-service, lomiri-history-service, qml-module-qtcontacts, fonts-ubuntu
+Section: comm
+Priority: optional
+Homepage: https://github.com/ubports/dialer-app
+Description: Phone app for Folios
+ Keypad, favorites, recents, contacts, voicemail and calls in the Suru
+ design, forked from the UBports dialer-app. Calls go through the Lomiri
+ telephony service (Recommends). "Phone (Demo)" shows the screens with
+ sample people on machines without a modem.
+Filename: pool/developer/folios-phone_0.1.5+225.93_all.deb
+Size: 25080
+MD5sum: 259243cb172c309826d18a08a0274f32
+SHA1: 6681f65c7c591f854f5da4851865468b4c078cf8
+SHA256: 46008de782d79c4e52cee5e06ada07953c44f0212235be5d56ae1d4cfbe5cd8b
+
+Package: folios-phone
+Version: 0.1.5+225.90
+Architecture: all
+Maintainer: Light Material Works <folios-ci@users.noreply.github.com>
+Installed-Size: 208
+Depends: folios-preview, folios-suru-kit (>= 3), qmlscene, qml-module-qtquick2, qml-module-qtquick-window2, qml-module-qtquick-controls2, qml-module-qtgraphicaleffects, qml-module-qt-labs-settings, qml-module-gsettings1.0, fonts-material-design-icons-iconfont
+Recommends: qml-module-lomiri-telephony, qml-module-lomiri-telephony-phonenumber, qml-module-lomiri-history, lomiri-telephony-service, lomiri-history-service, qml-module-qtcontacts, fonts-ubuntu
+Section: comm
+Priority: optional
+Homepage: https://github.com/ubports/dialer-app
+Description: Phone app for Folios
+ Keypad, favorites, recents, contacts, voicemail and calls in the Suru
+ design, forked from the UBports dialer-app. Calls go through the Lomiri
+ telephony service (Recommends). "Phone (Demo)" shows the screens with
+ sample people on machines without a modem.
+Filename: pool/developer/folios-phone_0.1.5+225.90_all.deb
+Size: 25088
+MD5sum: 397d3c38ac1db33ea3b2ed4e9c2fee51
+SHA1: b1bba36e21a5473c827cdbd2e1a84ff6f746c93e
+SHA256: e4020d42421a71fbdeab92020454cbd02708b05c9645d9738b47f65b5de33be9
+
+Package: folios-phone
+Version: 0.1.5+225.83
+Architecture: all
+Maintainer: Light Material Works <folios-ci@users.noreply.github.com>
+Installed-Size: 208
+Depends: folios-preview, folios-suru-kit (>= 3), qmlscene, qml-module-qtquick2, qml-module-qtquick-window2, qml-module-qtquick-controls2, qml-module-qtgraphicaleffects, qml-module-qt-labs-settings, qml-module-gsettings1.0, fonts-material-design-icons-iconfont
+Recommends: qml-module-lomiri-telephony, qml-module-lomiri-telephony-phonenumber, qml-module-lomiri-history, lomiri-telephony-service, lomiri-history-service, qml-module-qtcontacts, fonts-ubuntu
+Section: comm
+Priority: optional
+Homepage: https://github.com/ubports/dialer-app
+Description: Phone app for Folios
+ Keypad, favorites, recents, contacts, voicemail and calls in the Suru
+ design, forked from the UBports dialer-app. Calls go through the Lomiri
+ telephony service (Recommends). "Phone (Demo)" shows the screens with
+ sample people on machines without a modem.
+Filename: pool/developer/folios-phone_0.1.5+225.83_all.deb
+Size: 25076
+MD5sum: 580f327d18bd0d752952dc9df6529980
+SHA1: f2b6a249f1ecc0c6386c0299cec2296c768e40c6
+SHA256: a685e775638e99b6eed92ab6135b09b26815c24d5286eb369a7c8fcc0ac1b4ab
+
+Package: folios-phone
+Version: 0.1.5+225.80
+Architecture: all
+Maintainer: Light Material Works <folios-ci@users.noreply.github.com>
+Installed-Size: 208
+Depends: folios-preview, folios-suru-kit (>= 3), qmlscene, qml-module-qtquick2, qml-module-qtquick-window2, qml-module-qtquick-controls2, qml-module-qtgraphicaleffects, qml-module-qt-labs-settings, qml-module-gsettings1.0, fonts-material-design-icons-iconfont
+Recommends: qml-module-lomiri-telephony, qml-module-lomiri-telephony-phonenumber, qml-module-lomiri-history, lomiri-telephony-service, lomiri-history-service, qml-module-qtcontacts, fonts-ubuntu
+Section: comm
+Priority: optional
+Homepage: https://github.com/ubports/dialer-app
+Description: Phone app for Folios
+ Keypad, favorites, recents, contacts, voicemail and calls in the Suru
+ design, forked from the UBports dialer-app. Calls go through the Lomiri
+ telephony service (Recommends). "Phone (Demo)" shows the screens with
+ sample people on machines without a modem.
+Filename: pool/developer/folios-phone_0.1.5+225.80_all.deb
+Size: 25076
+MD5sum: 6c602030a9ed9c7a3968e933dc618392
+SHA1: fecfce0af0d3152d128c909c224ed70befdad777
+SHA256: f5bea1ef0a3294ec5601e691e4d89bde253cf2bbd946ae52f1784ae500297c97
+
+Package: folios-music
+Version: 0.1.1+225.97
+Architecture: all
+Maintainer: Light Material Works <folios-ci@users.noreply.github.com>
+Installed-Size: 416
+Depends: folios-preview, folios-suru-kit (>= 3), python3, python3-mutagen, openssl, xdg-utils, ca-certificates, qmlscene, qml-module-qtquick2, qml-module-qtquick-window2, qml-module-gsettings1.0, qml-module-qtmultimedia, fonts-material-design-icons-iconfont
+Recommends: libqt5multimedia5-plugins, gstreamer1.0-plugins-good, gstreamer1.0-plugins-bad, gstreamer1.0-libav, fonts-ubuntu, folios-browser
+Section: sound
+Priority: optional
+Homepage: https://github.com/ubports/music-app
+Description: Music app for Folios
+ Plays the music on the device, with Apple Music and SoundCloud beside it, in
+ the Suru design. Forked from the UBports music-app. "Music for Spotify" is a
+ separate app in the same package, as Spotify's rules require. "Music (Demo)"
+ shows the screens with made-up songs.
+Filename: pool/developer/folios-music_0.1.1+225.97_all.deb
+Size: 143884
+MD5sum: 987d79767ca53314f2cbaf185d47383d
+SHA1: 54f446a803609c301afa7a8447627db9c86563eb
+SHA256: 09b1af5ab8ad9f79230a7615956348f2ea7fc637cb0bfaebd6b804be480c3637
+
+Package: folios-music
+Version: 0.1.1+225.93
+Architecture: all
+Maintainer: Light Material Works <folios-ci@users.noreply.github.com>
+Installed-Size: 416
+Depends: folios-preview, folios-suru-kit (>= 3), python3, python3-mutagen, openssl, xdg-utils, ca-certificates, qmlscene, qml-module-qtquick2, qml-module-qtquick-window2, qml-module-gsettings1.0, qml-module-qtmultimedia, fonts-material-design-icons-iconfont
+Recommends: libqt5multimedia5-plugins, gstreamer1.0-plugins-good, gstreamer1.0-plugins-bad, gstreamer1.0-libav, fonts-ubuntu, folios-browser
+Section: sound
+Priority: optional
+Homepage: https://github.com/ubports/music-app
+Description: Music app for Folios
+ Plays the music on the device, with Apple Music and SoundCloud beside it, in
+ the Suru design. Forked from the UBports music-app. "Music for Spotify" is a
+ separate app in the same package, as Spotify's rules require. "Music (Demo)"
+ shows the screens with made-up songs.
+Filename: pool/developer/folios-music_0.1.1+225.93_all.deb
+Size: 143896
+MD5sum: 35e50b88d19bfe0076c0300c06d59251
+SHA1: 9524429ffd2fa78fd6e4c6fb43a4e88445c35bd8
+SHA256: 649c6ea10705794cd306c11f2fc8c1a852d6544f93e6857d347722a85e3d53d9
+
+Package: folios-music
+Version: 0.1.1+225.90
+Architecture: all
+Maintainer: Light Material Works <folios-ci@users.noreply.github.com>
+Installed-Size: 416
+Depends: folios-preview, folios-suru-kit (>= 3), python3, python3-mutagen, openssl, xdg-utils, ca-certificates, qmlscene, qml-module-qtquick2, qml-module-qtquick-window2, qml-module-gsettings1.0, qml-module-qtmultimedia, fonts-material-design-icons-iconfont
+Recommends: libqt5multimedia5-plugins, gstreamer1.0-plugins-good, gstreamer1.0-plugins-bad, gstreamer1.0-libav, fonts-ubuntu, folios-browser
+Section: sound
+Priority: optional
+Homepage: https://github.com/ubports/music-app
+Description: Music app for Folios
+ Plays the music on the device, with Apple Music and SoundCloud beside it, in
+ the Suru design. Forked from the UBports music-app. "Music for Spotify" is a
+ separate app in the same package, as Spotify's rules require. "Music (Demo)"
+ shows the screens with made-up songs.
+Filename: pool/developer/folios-music_0.1.1+225.90_all.deb
+Size: 143880
+MD5sum: d50d62886451899c59eb8a2347fae528
+SHA1: d9dc6de5495427dc6bed9dc49b6e1b59fd28a79b
+SHA256: 7fbbedd383da988d3cffadccda079717640402083f9b46f62bb363349aeabd28
+
+Package: folios-music
+Version: 0.1.1+225.83
+Architecture: all
+Maintainer: Light Material Works <folios-ci@users.noreply.github.com>
+Installed-Size: 416
+Depends: folios-preview, folios-suru-kit (>= 3), python3, python3-mutagen, openssl, xdg-utils, ca-certificates, qmlscene, qml-module-qtquick2, qml-module-qtquick-window2, qml-module-gsettings1.0, qml-module-qtmultimedia, fonts-material-design-icons-iconfont
+Recommends: libqt5multimedia5-plugins, gstreamer1.0-plugins-good, gstreamer1.0-plugins-bad, gstreamer1.0-libav, fonts-ubuntu, folios-browser
+Section: sound
+Priority: optional
+Homepage: https://github.com/ubports/music-app
+Description: Music app for Folios
+ Plays the music on the device, with Apple Music and SoundCloud beside it, in
+ the Suru design. Forked from the UBports music-app. "Music for Spotify" is a
+ separate app in the same package, as Spotify's rules require. "Music (Demo)"
+ shows the screens with made-up songs.
+Filename: pool/developer/folios-music_0.1.1+225.83_all.deb
+Size: 143904
+MD5sum: 33d37c1b7fe696998f903289b981db12
+SHA1: 8a04a9969a766b2c6c89d673ebec52df75c45c02
+SHA256: 5a3998d21e1b197930db5dabecf30b05a9ce25f1f820455ea1cb6bc49f7dca64
+
+Package: folios-music
+Version: 0.1.1+225.80
+Architecture: all
+Maintainer: Light Material Works <folios-ci@users.noreply.github.com>
+Installed-Size: 416
+Depends: folios-preview, folios-suru-kit (>= 3), python3, python3-mutagen, openssl, xdg-utils, ca-certificates, qmlscene, qml-module-qtquick2, qml-module-qtquick-window2, qml-module-gsettings1.0, qml-module-qtmultimedia, fonts-material-design-icons-iconfont
+Recommends: libqt5multimedia5-plugins, gstreamer1.0-plugins-good, gstreamer1.0-plugins-bad, gstreamer1.0-libav, fonts-ubuntu, folios-browser
+Section: sound
+Priority: optional
+Homepage: https://github.com/ubports/music-app
+Description: Music app for Folios
+ Plays the music on the device, with Apple Music and SoundCloud beside it, in
+ the Suru design. Forked from the UBports music-app. "Music for Spotify" is a
+ separate app in the same package, as Spotify's rules require. "Music (Demo)"
+ shows the screens with made-up songs.
+Filename: pool/developer/folios-music_0.1.1+225.80_all.deb
+Size: 143896
+MD5sum: a620fc638af0f663d0acbc34861fd80a
+SHA1: f6d42ce554852312caaa2912487872a76cf9e798
+SHA256: 4da82dd01299f79e6b1f8711a26718aa54d2acdec64fbc567f07660efec7cc44
+
+Package: folios-photos
+Version: 0.1.0+225.97
+Architecture: all
+Maintainer: Light Material Works <folios-ci@users.noreply.github.com>
+Installed-Size: 1288
+Depends: folios-preview, folios-suru-kit (>= 3), python3, python3-pil, qmlscene, qml-module-qtquick2, qml-module-qtquick-window2, qml-module-qtquick-controls2, qml-module-qtgraphicaleffects, qml-module-gsettings1.0, fonts-material-design-icons-iconfont
+Recommends: qml-module-qtmultimedia, libqt5multimedia5-plugins, gstreamer1.0-plugins-good, gstreamer1.0-libav, ffmpegthumbnailer, libheif-examples, wl-clipboard, xdg-utils, fonts-ubuntu
+Conflicts: lomiri-gallery-app
+Replaces: lomiri-gallery-app
+Provides: lomiri-gallery-app
+Section: graphics
+Priority: optional
+Homepage: https://github.com/ubports/gallery-app
+Description: Photos app for Folios
+ The photos and videos on the device by month, with memories, albums,
+ favorites, search by place and simple editing, in the Suru design. Forked
+ from the UBports gallery-app, whose albums come along. "Photos (Demo)" shows
+ it with sample pictures.
+Filename: pool/developer/folios-photos_0.1.0+225.97_all.deb
+Size: 1133324
+MD5sum: 36b852c35a53d215aea31e1dce1a4f8b
+SHA1: ac9a12a1babd04286d6501782adfc7109b21052c
+SHA256: 31c04e70e83e7bdf6e37efaecf76d5f0874e704261b7c3dbabca53a80196eaa3
+
+Package: folios-messages
+Version: 0.1.0+225.97
+Architecture: all
+Maintainer: Light Material Works <folios-ci@users.noreply.github.com>
+Installed-Size: 112
+Depends: folios-preview, folios-suru-kit (>= 3), python3, python3-pyqt5, python3-pyqt5.qtquick, python3-gi, python3-cryptography (>= 40), qml-module-qtquick2, qml-module-qtquick-window2, qml-module-qtquick-controls2, qml-module-qtgraphicaleffects, qml-module-gsettings1.0, fonts-material-design-icons-iconfont
+Recommends: bluez, qml-module-lomiri-telephony, qml-module-lomiri-history, lomiri-telephony-service, lomiri-history-service, qml-module-qtcontacts, fonts-ubuntu
+Section: comm
+Priority: optional
+Homepage: https://github.com/ubports/messaging-app
+Description: Folios Messages
+ Suru SMS and MMS conversations with an optional, session-only
+ Bluetooth LE mesh service. Demo mode uses only local samples.
+Filename: pool/developer/folios-messages_0.1.0+225.97_all.deb
+Size: 19928
+MD5sum: 1e59cf1b7884b12f2a397c870b762d1a
+SHA1: 32dc5a57f040fbc8971211febdbc799780b863b0
+SHA256: 9cd1609b613478e46305a44255a716db0e6f17247cebef0e6db7cdec5220aa34
+
+Package: folios-files
+Version: 0.1.0+225.97
+Architecture: all
+Maintainer: Light Material Works <folios-ci@users.noreply.github.com>
+Installed-Size: 220
+Depends: folios-preview, folios-suru-kit (>= 3), python3 (>= 3.12), python3-pyqt5, python3-pyqt5.qtquick, python3-gi, qml-module-qtquick2, qml-module-qtquick-window2, qml-module-qtquick-controls2, qml-module-qtgraphicaleffects, qml-module-gsettings1.0, fonts-material-design-icons-iconfont, xdg-utils
+Recommends: fonts-ubuntu, poppler-utils, ffmpegthumbnailer
+Conflicts: lomiri-filemanager-app
+Replaces: lomiri-filemanager-app
+Provides: lomiri-filemanager-app
+Section: utils
+Priority: optional
+Homepage: https://github.com/ubports/filemanager-app
+Description: File manager for Folios
+ Places, recent files, search, previews, archives and a Trash with undo, in the
+ Suru design. Forked from the UBports file manager, which it replaces.
+Filename: pool/developer/folios-files_0.1.0+225.97_all.deb
+Size: 32088
+MD5sum: 09af809a75b668829033dfd0f1246284
+SHA1: 50490798b383b77cb0f6aa7aed021067b80644e4
+SHA256: d6dab9000871650015f07d0264463204154379efce5965a7aae4f5387229c02f
+
+Package: folios-photos
+Version: 0.1.0+225.93
+Architecture: all
+Maintainer: Light Material Works <folios-ci@users.noreply.github.com>
+Installed-Size: 1288
+Depends: folios-preview, folios-suru-kit (>= 3), python3, python3-pil, qmlscene, qml-module-qtquick2, qml-module-qtquick-window2, qml-module-qtquick-controls2, qml-module-qtgraphicaleffects, qml-module-gsettings1.0, fonts-material-design-icons-iconfont
+Recommends: qml-module-qtmultimedia, libqt5multimedia5-plugins, gstreamer1.0-plugins-good, gstreamer1.0-libav, ffmpegthumbnailer, libheif-examples, wl-clipboard, xdg-utils, fonts-ubuntu
+Conflicts: lomiri-gallery-app
+Replaces: lomiri-gallery-app
+Provides: lomiri-gallery-app
+Section: graphics
+Priority: optional
+Homepage: https://github.com/ubports/gallery-app
+Description: Photos app for Folios
+ The photos and videos on the device by month, with memories, albums,
+ favorites, search by place and simple editing, in the Suru design. Forked
+ from the UBports gallery-app, whose albums come along. "Photos (Demo)" shows
+ it with sample pictures.
+Filename: pool/developer/folios-photos_0.1.0+225.93_all.deb
+Size: 1133332
+MD5sum: b50318c1162f746120b08d5e07378be1
+SHA1: ad3386006f7e5743688337d7fe6a4735b0aadcfe
+SHA256: a49acf950cc33aa652fc400e6d08d5d3225a9434d4174e8c60efca8cb991c095
+
+Package: folios-messages
+Version: 0.1.0+225.93
+Architecture: all
+Maintainer: Light Material Works <folios-ci@users.noreply.github.com>
+Installed-Size: 112
+Depends: folios-preview, folios-suru-kit (>= 3), python3, python3-pyqt5, python3-pyqt5.qtquick, python3-gi, python3-cryptography (>= 40), qml-module-qtquick2, qml-module-qtquick-window2, qml-module-qtquick-controls2, qml-module-qtgraphicaleffects, qml-module-gsettings1.0, fonts-material-design-icons-iconfont
+Recommends: bluez, qml-module-lomiri-telephony, qml-module-lomiri-history, lomiri-telephony-service, lomiri-history-service, qml-module-qtcontacts, fonts-ubuntu
+Section: comm
+Priority: optional
+Homepage: https://github.com/ubports/messaging-app
+Description: Folios Messages
+ Suru SMS and MMS conversations with an optional, session-only
+ Bluetooth LE mesh service. Demo mode uses only local samples.
+Filename: pool/developer/folios-messages_0.1.0+225.93_all.deb
+Size: 19964
+MD5sum: 3620c339395064ed0703827dc87b6120
+SHA1: 6a4388417b0682863fcc96f25c397ba23f2094c8
+SHA256: 9f30ed8907186c933b02b0bac04126413a5b860a608799762df7128c7c483ae7
+
+Package: folios-files
+Version: 0.1.0+225.93
+Architecture: all
+Maintainer: Light Material Works <folios-ci@users.noreply.github.com>
+Installed-Size: 220
+Depends: folios-preview, folios-suru-kit (>= 3), python3 (>= 3.12), python3-pyqt5, python3-pyqt5.qtquick, python3-gi, qml-module-qtquick2, qml-module-qtquick-window2, qml-module-qtquick-controls2, qml-module-qtgraphicaleffects, qml-module-gsettings1.0, fonts-material-design-icons-iconfont, xdg-utils
+Recommends: fonts-ubuntu, poppler-utils, ffmpegthumbnailer
+Conflicts: lomiri-filemanager-app
+Replaces: lomiri-filemanager-app
+Provides: lomiri-filemanager-app
+Section: utils
+Priority: optional
+Homepage: https://github.com/ubports/filemanager-app
+Description: File manager for Folios
+ Places, recent files, search, previews, archives and a Trash with undo, in the
+ Suru design. Forked from the UBports file manager, which it replaces.
+Filename: pool/developer/folios-files_0.1.0+225.93_all.deb
+Size: 32080
+MD5sum: 35eefb4d49aeaae96beceb1715c2aa2b
+SHA1: 99ec9b6dafdf56462be90117765b00b423958cda
+SHA256: 3922bef4a7d0645fc0d39ce2925da0499d7be1df168086bbe7f17219639b2fe3
+
+Package: folios-messages
+Version: 0.1.0+225.90
+Architecture: all
+Maintainer: Light Material Works <folios-ci@users.noreply.github.com>
+Installed-Size: 112
+Depends: folios-preview, folios-suru-kit (>= 3), python3, python3-pyqt5, python3-pyqt5.qtquick, python3-gi, python3-cryptography (>= 40), qml-module-qtquick2, qml-module-qtquick-window2, qml-module-qtquick-controls2, qml-module-qtgraphicaleffects, qml-module-gsettings1.0, fonts-material-design-icons-iconfont
+Recommends: bluez, qml-module-lomiri-telephony, qml-module-lomiri-history, lomiri-telephony-service, lomiri-history-service, qml-module-qtcontacts, fonts-ubuntu
+Section: comm
+Priority: optional
+Homepage: https://github.com/ubports/messaging-app
+Description: Folios Messages
+ Suru SMS and MMS conversations with an optional, session-only
+ Bluetooth LE mesh service. Demo mode uses only local samples.
+Filename: pool/developer/folios-messages_0.1.0+225.90_all.deb
+Size: 19940
+MD5sum: 97eb21a428ac7a2ef57bf050a2967afe
+SHA1: 809c3bde881284898fb6faae8e6d363a91c2cee2
+SHA256: 0cf7c4b2a87608baed3bdc7d3e91c6a9afc6bb144f5892db585b18e17f3eb098
+
+Package: folios-files
+Version: 0.1.0+225.90
+Architecture: all
+Maintainer: Light Material Works <folios-ci@users.noreply.github.com>
+Installed-Size: 220
+Depends: folios-preview, folios-suru-kit (>= 3), python3 (>= 3.12), python3-pyqt5, python3-pyqt5.qtquick, python3-gi, qml-module-qtquick2, qml-module-qtquick-window2, qml-module-qtquick-controls2, qml-module-qtgraphicaleffects, qml-module-gsettings1.0, fonts-material-design-icons-iconfont, xdg-utils
+Recommends: fonts-ubuntu, poppler-utils, ffmpegthumbnailer
+Conflicts: lomiri-filemanager-app
+Replaces: lomiri-filemanager-app
+Provides: lomiri-filemanager-app
+Section: utils
+Priority: optional
+Homepage: https://github.com/ubports/filemanager-app
+Description: File manager for Folios
+ Places, recent files, search, previews, archives and a Trash with undo, in the
+ Suru design. Forked from the UBports file manager, which it replaces.
+Filename: pool/developer/folios-files_0.1.0+225.90_all.deb
+Size: 32076
+MD5sum: 645841646bd48748c78f34eb9bae9de9
+SHA1: 41126df06dfc07da4afa5e8c63c038ec3a729a64
+SHA256: da2df2360382d3c5a60b0472345c86b33344608aaed853e32be4109582f24345
+
+Package: folios-messages
+Version: 0.1.0+225.83
+Architecture: all
+Maintainer: Light Material Works <folios-ci@users.noreply.github.com>
+Installed-Size: 112
+Depends: folios-preview, folios-suru-kit (>= 3), python3, python3-pyqt5, python3-pyqt5.qtquick, python3-gi, python3-cryptography (>= 40), qml-module-qtquick2, qml-module-qtquick-window2, qml-module-qtquick-controls2, qml-module-qtgraphicaleffects, qml-module-gsettings1.0, fonts-material-design-icons-iconfont
+Recommends: bluez, qml-module-lomiri-telephony, qml-module-lomiri-history, lomiri-telephony-service, lomiri-history-service, qml-module-qtcontacts, fonts-ubuntu
+Section: comm
+Priority: optional
+Homepage: https://github.com/ubports/messaging-app
+Description: Folios Messages
+ Suru SMS and MMS conversations with an optional, session-only
+ Bluetooth LE mesh service. Demo mode uses only local samples.
+Filename: pool/developer/folios-messages_0.1.0+225.83_all.deb
+Size: 19952
+MD5sum: cfda50ca4ac4730ed28a2a84de51d8b6
+SHA1: 47a22a0b7217baa86b878cc3228347c43471b599
+SHA256: dc15eb10f0ee215e93d46f2e5ecada93faf4a11745281caef830a63709590968
+
+Package: folios-files
+Version: 0.1.0+225.83
+Architecture: all
+Maintainer: Light Material Works <folios-ci@users.noreply.github.com>
+Installed-Size: 216
+Depends: folios-preview, folios-suru-kit (>= 3), python3 (>= 3.12), python3-pyqt5, python3-pyqt5.qtquick, python3-gi, qml-module-qtquick2, qml-module-qtquick-window2, qml-module-qtquick-controls2, qml-module-qtgraphicaleffects, qml-module-gsettings1.0, fonts-material-design-icons-iconfont, xdg-utils
+Recommends: fonts-ubuntu, poppler-utils, ffmpegthumbnailer
+Conflicts: lomiri-filemanager-app
+Replaces: lomiri-filemanager-app
+Provides: lomiri-filemanager-app
+Section: utils
+Priority: optional
+Homepage: https://github.com/ubports/filemanager-app
+Description: File manager for Folios
+ Places, recent files, search, previews, archives and a Trash with undo, in the
+ Suru design. Forked from the UBports file manager, which it replaces.
+Filename: pool/developer/folios-files_0.1.0+225.83_all.deb
+Size: 32072
+MD5sum: 09838edfff6eb7da97743e1b205c3250
+SHA1: b8f7eb9438b83011e45fb927b3c8c241d944141d
+SHA256: 87e8d44d07400cb5d4595c4fe7ddfef70e71c898aea591f4d5dd1a546704700d
+
+Package: folios-messages
+Version: 0.1.0+225.80
+Architecture: all
+Maintainer: Light Material Works <folios-ci@users.noreply.github.com>
+Installed-Size: 112
+Depends: folios-preview, folios-suru-kit (>= 3), python3, python3-pyqt5, python3-pyqt5.qtquick, python3-gi, python3-cryptography (>= 40), qml-module-qtquick2, qml-module-qtquick-window2, qml-module-qtquick-controls2, qml-module-qtgraphicaleffects, qml-module-gsettings1.0, fonts-material-design-icons-iconfont
+Recommends: bluez, qml-module-lomiri-telephony, qml-module-lomiri-history, lomiri-telephony-service, lomiri-history-service, qml-module-qtcontacts, fonts-ubuntu
+Section: comm
+Priority: optional
+Homepage: https://github.com/ubports/messaging-app
+Description: Folios Messages
+ Suru SMS and MMS conversations with an optional, session-only
+ Bluetooth LE mesh service. Demo mode uses only local samples.
+Filename: pool/developer/folios-messages_0.1.0+225.80_all.deb
+Size: 19956
+MD5sum: cad5986cbbbca363863d900da664b38d
+SHA1: 1251c27d725713680ca5a9a3bd64d5c3718bf524
+SHA256: 47e585bfa6862f575371f22cdc60bcdf4aa4cd761c6aa5183b9a7b711faeddde

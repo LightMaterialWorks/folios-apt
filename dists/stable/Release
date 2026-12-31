@@ -1,0 +1,23 @@
+Origin: Folios
+Label: Folios
+Suite: stable
+Codename: stable
+Date: Thu, 31 Dec 2026 23:53:30 GMT
+Architectures: arm64 amd64
+Components: main
+Description: Folios stable packages
+MD5Sum:
+ 693aeb1d520aa90f3523e2aaa635a66c    11107 main/binary-arm64/Packages
+ a4972225c776d0e35b2d5216eb7c66cb     3375 main/binary-arm64/Packages.gz
+ a105ebb3a5ef839ebdbffefba511fd47    11107 main/binary-amd64/Packages
+ 9590d1d245ae87e90bf95f89ad038deb     3376 main/binary-amd64/Packages.gz
+SHA1:
+ cfc377bb3cf9da3a4df26f350892faca9b99da14    11107 main/binary-arm64/Packages
+ 8f01d43c62ebe1a509225f2075049c4f414835a7     3375 main/binary-arm64/Packages.gz
+ ef8ebb80885245c86d6f2b5e49c4b01ba75d2299    11107 main/binary-amd64/Packages
+ 12e3c7da12668eb6dcfad985cfbffd79824db07a     3376 main/binary-amd64/Packages.gz
+SHA256:
+ 85613b52083b271e02cf532de261fe759536da0b39603963d1ca2ff09a088d1b    11107 main/binary-arm64/Packages
+ 136581287653c93f5efd3a59d2cc4e54df9486dfed8078d9b90e112f921bbb1a     3375 main/binary-arm64/Packages.gz
+ 72923e874f0c9f1b56b82045e562b5a5e578f2cce55efd8ea3b9a608592319f6    11107 main/binary-amd64/Packages
+ 392d36bea78da6303c3069b185215d784232de4eac0ea54686f3ae258b6297ab     3376 main/binary-amd64/Packages.gz
